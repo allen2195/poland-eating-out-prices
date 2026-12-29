@@ -1,0 +1,42 @@
+{
+  "source": "Eurostat prc_hicp_midx, I15, CP011 food, CP111 catering",
+  "eurostat_updated": "2026-02-06T23:00:00+0100",
+  "months": "2020-01 to 2025-12",
+  "cumulative_change_jan2020_to_dec2025_pct": {
+    "Poland Food (groceries)": 47.0,
+    "Poland Catering services": 70.8,
+    "EU27 Food (groceries)": 36.4,
+    "EU27 Catering services": 32.6
+  },
+  "dec2025_yoy_pct": {
+    "Poland Food (groceries)": 2.1,
+    "Poland Catering services": 5.2,
+    "EU27 Food (groceries)": 2.4,
+    "EU27 Catering services": 4.1
+  },
+  "peak_yoy": {
+    "Poland Food (groceries)": {
+      "month": "2023-03",
+      "pct": 25.1,
+      "lowest_yoy_pct": -0.1
+    },
+    "Poland Catering services": {
+      "month": "2022-12",
+      "pct": 20.9,
+      "lowest_yoy_pct": 5.2
+    },
+    "EU27 Food (groceries)": {
+      "month": "2023-03",
+      "pct": 19.6,
+      "lowest_yoy_pct": -0.0
+    },
+    "EU27 Catering services": {
+      "month": "2023-02",
+      "pct": 9.8,
+      "lowest_yoy_pct": 1.6
+    }
+  },
+  "poland_catering_relative_to_food_change_pct": 16.2,
+  "poland_months_catering_yoy_above_food_yoy": 48,
+  "months_with_yoy": 60
+}
